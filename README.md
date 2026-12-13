@@ -64,7 +64,7 @@ The Excel dashboard presents:
 
 - `HR_Analytics_Employee_Attrition.xlsx` - Excel analysis and dashboard workbook.
 - `HR_Employee_Data.csv` - Simulated employee dataset.
-- `dashboard.png` – Dashboard screenshot.
+- `dashboard.png` - Dashboard screenshot.
 
 ## Skills Demonstrated
 
